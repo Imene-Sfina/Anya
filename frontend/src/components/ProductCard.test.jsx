@@ -1,3 +1,4 @@
+
 import React from 'react';
 import { render, screen, fireEvent, cleanup } from '@testing-library/react';
 import '@testing-library/jest-dom';
@@ -36,7 +37,8 @@ describe('ProductCard', () => {
   test('displays product name and price', () => {
     render(<ProductCard product={product} />);
 
-    expect(screen.getByText('Laptop')).toBeInTheDocument();
+    // Negative test: intentionally incorrect expected name
+    expect(screen.getByText('Laptop XYZ')).toBeInTheDocument();
     expect(screen.getByText(/1200.00/)).toBeInTheDocument();
     expect(screen.getByText('TND')).toBeInTheDocument();
   });
