@@ -7,4 +7,4 @@
 ## Monitoring
 
 - [Grafana Dashboard](http://localhost:3001)
-- [Prometheus](http://localhost:9090/graph?g0.expr=jvm_memory_used_bytes%7Barea%3D%22heap%22%7D&g0.tab=0)
+- [Prometheus - JVM Memory](http://localhost:9090/graph?g0.expr=jvm_memory_used_bytes%7Barea%3D%22heap%22%7D&g0.tab=0)
