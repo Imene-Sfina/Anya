@@ -8,7 +8,7 @@
 - [Prometheus Configuration](https://github.com/Imene-Sfina/Anya/blob/main/monitoring/prometheus/prometheus.yml)
 - [Prometheus – JVM Memory Metrics](http://localhost:9090/graph?g0.expr=jvm_memory_used_bytes&g0.tab=0)
 - [Grafana](http://localhost:3001)
-- - [Jenkins CI/CD Pipeline](http://localhost:8081/job/Anya-CI-CD/)
+- [Jenkins CI/CD Pipeline](http://localhost:8081/job/Anya-CI-CD/)
 
 ## Prometheus Graphs
 
